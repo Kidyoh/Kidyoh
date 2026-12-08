@@ -7,11 +7,11 @@
 <rect x="75.9" y="129.5" width="46.4" height="132.5" rx="5" fill="#2563eb" opacity="0.42"/>
 <text x="99.1" y="121.5" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">340</text>
 <text x="99.1" y="286" font-size="13" fill="#59636e" text-anchor="middle">Sun</text>
-<rect x="142.2" y="134.2" width="46.4" height="127.8" rx="5" fill="#2563eb" opacity="0.42"/>
-<text x="165.4" y="126.2" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">328</text>
+<rect x="142.2" y="127.9" width="46.4" height="134.1" rx="5" fill="#2563eb" opacity="0.42"/>
+<text x="165.4" y="119.9" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">344</text>
 <text x="165.4" y="286" font-size="13" fill="#59636e" text-anchor="middle">Mon</text>
-<rect x="208.5" y="112.7" width="46.4" height="149.3" rx="5" fill="#2563eb" opacity="0.42"/>
-<text x="231.7" y="104.7" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">383</text>
+<rect x="208.5" y="111.2" width="46.4" height="150.8" rx="5" fill="#2563eb" opacity="0.42"/>
+<text x="231.7" y="103.2" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">387</text>
 <text x="231.7" y="286" font-size="13" fill="#59636e" text-anchor="middle">Tue</text>
 <rect x="274.8" y="124.8" width="46.4" height="137.2" rx="5" fill="#2563eb" opacity="0.42"/>
 <text x="298.0" y="116.8" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">352</text>
@@ -28,15 +28,15 @@
 <text x="640" y="52" font-size="22" font-weight="700" fill="#1f2328">What the year was made of</text>
 <text x="640" y="76" font-size="14" fill="#59636e">Contributions by type, last year</text>
 <text x="744" y="126.3211009174312" font-size="14" fill="#59636e" text-anchor="end">Commits</text>
-<rect x="756" y="107.5" width="28.7" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="28.7" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="794.7" y="126.3211009174312" font-size="14" font-weight="600" fill="#1f2328">189</text>
+<rect x="756" y="107.5" width="28.6" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="28.6" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="794.6" y="126.3211009174312" font-size="14" font-weight="600" fill="#1f2328">190</text>
 <text x="744" y="169.44036697247708" font-size="14" fill="#59636e" text-anchor="end">Pull requests</text>
-<rect x="756" y="150.6" width="4.3" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="4.3" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="770.3" y="169.44036697247708" font-size="14" font-weight="600" fill="#1f2328">28</text>
+<rect x="756" y="150.6" width="4.4" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="4.4" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="770.4" y="169.44036697247708" font-size="14" font-weight="600" fill="#1f2328">29</text>
 <text x="744" y="212.55963302752295" font-size="14" fill="#59636e" text-anchor="end">New repos</text>
 <rect x="756" y="193.8" width="5.9" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="5.9" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
 <text x="771.9" y="212.55963302752295" font-size="14" font-weight="600" fill="#1f2328">39</text>
 <text x="744" y="255.67889908256882" font-size="14" fill="#59636e" text-anchor="end">Private work</text>
 <rect x="756" y="236.9" width="328.0" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="328.0" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#1f2328">2,160</text>
+<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#1f2328">2,180</text>
 </svg>
