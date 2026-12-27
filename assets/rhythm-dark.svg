@@ -4,8 +4,8 @@
 
 <text x="56" y="52" font-size="22" font-weight="700" fill="#e6edf3">Busiest on Wednesdays</text>
 <text x="56" y="76" font-size="14" fill="#9198a1">Contributions by weekday, last year</text>
-<rect x="75.9" y="147.1" width="46.4" height="114.9" rx="5" fill="#60a5fa" opacity="0.42"/>
-<text x="99.1" y="139.1" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">363</text>
+<rect x="75.9" y="146.7" width="46.4" height="115.3" rx="5" fill="#60a5fa" opacity="0.42"/>
+<text x="99.1" y="138.7" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">364</text>
 <text x="99.1" y="286" font-size="13" fill="#9198a1" text-anchor="middle">Sun</text>
 <rect x="142.2" y="142.9" width="46.4" height="119.1" rx="5" fill="#60a5fa" opacity="0.42"/>
 <text x="165.4" y="134.9" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">376</text>
@@ -22,21 +22,21 @@
 <rect x="407.4" y="131.5" width="46.4" height="130.5" rx="5" fill="#60a5fa" opacity="0.42"/>
 <text x="430.6" y="123.5" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">412</text>
 <text x="430.6" y="286" font-size="13" fill="#9198a1" text-anchor="middle">Fri</text>
-<rect x="473.7" y="165.1" width="46.4" height="96.9" rx="5" fill="#60a5fa" opacity="0.42"/>
-<text x="496.9" y="157.1" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">306</text>
+<rect x="473.7" y="160.4" width="46.4" height="101.6" rx="5" fill="#60a5fa" opacity="0.42"/>
+<text x="496.9" y="152.4" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="middle">321</text>
 <text x="496.9" y="286" font-size="13" fill="#9198a1" text-anchor="middle">Sat</text>
 <text x="640" y="52" font-size="22" font-weight="700" fill="#e6edf3">What the year was made of</text>
 <text x="640" y="76" font-size="14" fill="#9198a1">Contributions by type, last year</text>
 <text x="744" y="126.3211009174312" font-size="14" fill="#9198a1" text-anchor="end">Commits</text>
-<rect x="756" y="107.5" width="25.9" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="25.9" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="791.9" y="126.3211009174312" font-size="14" font-weight="600" fill="#e6edf3">201</text>
+<rect x="756" y="107.5" width="25.7" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="25.7" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="791.7" y="126.3211009174312" font-size="14" font-weight="600" fill="#e6edf3">201</text>
 <text x="744" y="169.44036697247708" font-size="14" fill="#9198a1" text-anchor="end">Pull requests</text>
-<rect x="756" y="150.6" width="5.3" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="5.3" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="771.3" y="169.44036697247708" font-size="14" font-weight="600" fill="#e6edf3">41</text>
+<rect x="756" y="150.6" width="5.2" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="5.2" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="771.2" y="169.44036697247708" font-size="14" font-weight="600" fill="#e6edf3">41</text>
 <text x="744" y="212.55963302752295" font-size="14" fill="#9198a1" text-anchor="end">New repos</text>
 <rect x="756" y="193.8" width="5.1" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="5.1" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
 <text x="771.1" y="212.55963302752295" font-size="14" font-weight="600" fill="#e6edf3">40</text>
 <text x="744" y="255.67889908256882" font-size="14" fill="#9198a1" text-anchor="end">Private work</text>
 <rect x="756" y="236.9" width="328.0" height="27.6" rx="4" fill="#60a5fa"><animate attributeName="width" from="0" to="328.0" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#e6edf3">2,550</text>
+<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#e6edf3">2,566</text>
 </svg>
