@@ -19,8 +19,8 @@
 <rect x="341.1" y="119.3" width="46.4" height="142.7" rx="5" fill="#2563eb" opacity="0.42"/>
 <text x="364.3" y="111.3" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">461</text>
 <text x="364.3" y="286" font-size="13" fill="#59636e" text-anchor="middle">Thu</text>
-<rect x="407.4" y="134.5" width="46.4" height="127.5" rx="5" fill="#2563eb" opacity="0.42"/>
-<text x="430.6" y="126.5" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">412</text>
+<rect x="407.4" y="127.3" width="46.4" height="134.7" rx="5" fill="#2563eb" opacity="0.42"/>
+<text x="430.6" y="119.3" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">435</text>
 <text x="430.6" y="286" font-size="13" fill="#59636e" text-anchor="middle">Fri</text>
 <rect x="473.7" y="163.6" width="46.4" height="98.4" rx="5" fill="#2563eb" opacity="0.42"/>
 <text x="496.9" y="155.6" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">318</text>
@@ -28,15 +28,15 @@
 <text x="640" y="52" font-size="22" font-weight="700" fill="#1f2328">What the year was made of</text>
 <text x="640" y="76" font-size="14" fill="#59636e">Contributions by type, last year</text>
 <text x="744" y="126.3211009174312" font-size="14" fill="#59636e" text-anchor="end">Commits</text>
-<rect x="756" y="107.5" width="24.9" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="24.9" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="790.9" y="126.3211009174312" font-size="14" font-weight="600" fill="#1f2328">201</text>
+<rect x="756" y="107.5" width="24.7" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="24.7" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="790.7" y="126.3211009174312" font-size="14" font-weight="600" fill="#1f2328">201</text>
 <text x="744" y="169.44036697247708" font-size="14" fill="#59636e" text-anchor="end">Pull requests</text>
-<rect x="756" y="150.6" width="5.1" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="5.1" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="771.1" y="169.44036697247708" font-size="14" font-weight="600" fill="#1f2328">41</text>
+<rect x="756" y="150.6" width="5.0" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="5.0" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="771.0" y="169.44036697247708" font-size="14" font-weight="600" fill="#1f2328">41</text>
 <text x="744" y="212.55963302752295" font-size="14" fill="#59636e" text-anchor="end">New repos</text>
-<rect x="756" y="193.8" width="5.0" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="5.0" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="771.0" y="212.55963302752295" font-size="14" font-weight="600" fill="#1f2328">40</text>
+<rect x="756" y="193.8" width="4.9" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="4.9" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
+<text x="770.9" y="212.55963302752295" font-size="14" font-weight="600" fill="#1f2328">40</text>
 <text x="744" y="255.67889908256882" font-size="14" fill="#59636e" text-anchor="end">Private work</text>
 <rect x="756" y="236.9" width="328.0" height="27.6" rx="4" fill="#2563eb"><animate attributeName="width" from="0" to="328.0" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0 0.2 1" keyTimes="0;1"/></rect>
-<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#1f2328">2,649</text>
+<text x="1094.0" y="255.67889908256882" font-size="14" font-weight="600" fill="#1f2328">2,672</text>
 </svg>
